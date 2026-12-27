@@ -1,0 +1,21 @@
+[
+  {"name": "s_base",      "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+
+  {"name": "s_lr1e4",     "lr": 1e-4, "warmup_steps": 500, "weight_decay": 1e-5, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+  {"name": "s_lr1e3",     "lr": 1e-3, "warmup_steps": 500, "weight_decay": 1e-5, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+
+  {"name": "s_wd1e4",     "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-4, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+  {"name": "s_wd1e3",     "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-3, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+
+  {"name": "s_drop10",    "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "dropout": 0.1, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+  {"name": "s_drop50",    "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "dropout": 0.5, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+
+  {"name": "s_head128",   "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "hidden_dims": [128],      "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+  {"name": "s_head64",    "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "hidden_dims": [64],       "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+  {"name": "s_head128_64","lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "hidden_dims": [128, 64],  "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+
+  {"name": "s_pw_sqrt",   "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "pos_weight_mode": "sqrt", "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+  {"name": "s_pw32",      "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "pos_weight_mode": "32",   "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30},
+
+  {"name": "s_batch512",  "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "batch_size": 512, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30}
+]

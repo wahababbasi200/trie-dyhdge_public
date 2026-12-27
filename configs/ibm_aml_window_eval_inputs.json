@@ -1,0 +1,1102 @@
+{
+  "schema": 1,
+  "dataset": "ibm_aml",
+  "window": "pretail_v1",
+  "input_fingerprint": "238a4c76fc592a00",
+  "state_repo": "wahababbasi200/trie-dyhdge-state",
+  "source_scope": "results/ibm_aml/runs/238a4c76fc592a00/clean_v1",
+  "fusion_scope": "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1",
+  "eval_inputs": "data/processed/ibm_aml/eval_windows/pretail_v1",
+  "seeds": [
+    42,
+    123,
+    456,
+    256,
+    789
+  ],
+  "checked_against_remote": "2ac8002de9dc85de2deb9f8ec2f60359ab759680",
+  "awaiting_upload": [
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_accounts.parquet",
+    "data/processed/ibm_aml/eval_windows/pretail_v1/labels.parquet",
+    "data/processed/ibm_aml/eval_windows/pretail_v1/full_window_labels.parquet",
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_tokenized.parquet",
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_sequences.npz",
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_account_ids.json",
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_snapshot.pt",
+    "data/processed/ibm_aml/eval_windows/pretail_v1/build_manifest.json"
+  ],
+  "files": {
+    "data/processed/ibm_aml/split_config.json": {
+      "sha256": "50ff3ae40a5b2d7103b0b17b5e21f4803b96665afad0d63033b9c3fb765e21c9",
+      "size": 2582
+    },
+    "data/processed/ibm_aml_semantic/tokenizer_config.json": {
+      "sha256": "5e9dc200d6f5df99710ba8c60cdb83f3fd4aec1fcad31811b7df336bdbbc8416",
+      "size": 1183
+    },
+    "data/processed/ibm_aml_semantic/segmentation_config.json": {
+      "sha256": "aed8e873c19b021c6a36ab86dc3518d5834f7509ffd303a64f79f6505d1ee3bf",
+      "size": 666
+    },
+    "data/processed/ibm_aml_semantic/fx_rates.json": {
+      "sha256": "9595cbd1b6bef8a28f4c3add117aad6c513c1f3dc535ff80b67a8d7bb54423ae",
+      "size": 646
+    },
+    "data/processed/ibm_aml_temporal/feature_names.json": {
+      "sha256": "eb503d9bed40a69ba12c360cbed2d76123e3194c041953ce3ba93769abd8db17",
+      "size": 1473
+    },
+    "data/processed/ibm_aml_semantic/train_tokenized.parquet": {
+      "sha256": "08f7b8729c7e5fdf0113b5b12b8a8bb61b2dd4bfd5a32bd7f8f8d43b60d25696",
+      "size": 58920431
+    },
+    "data/processed/ibm_aml_semantic/val_tokenized.parquet": {
+      "sha256": "04043f35cf2973df006ca807bb08d72fc61df41a9cb0591dc1d6d1f3d44acdaa",
+      "size": 48165968
+    },
+    "data/processed/ibm_aml_semantic/test_tokenized.parquet": {
+      "sha256": "8309839395bb93d4c1260068e5b3c0399f1e152e0477120f7e8661670d99f9ea",
+      "size": 52904669
+    },
+    "data/processed/ibm_aml_temporal/train_sequences.npz": {
+      "sha256": "1bbb61db4b62dce6ceaac42717a14878a8379087de9eeb6597401711e952273f",
+      "size": 77578706
+    },
+    "data/processed/ibm_aml_temporal/val_sequences.npz": {
+      "sha256": "d60967a96acd59cb2a1469091a153fbed2f657f0f5ceb3cc20b9a484f647d7c7",
+      "size": 62386871
+    },
+    "data/processed/ibm_aml_temporal/test_sequences.npz": {
+      "sha256": "f8efe4143036908161bff751ff39beea6c239491cb870fb516981665692ca9d9",
+      "size": 68740908
+    },
+    "data/processed/ibm_aml_temporal/train_account_ids.json": {
+      "sha256": "158d14934b88ee3fc255961366084d9eac6fe46e7d555810da7bcc3515c52c8a",
+      "size": 8467067
+    },
+    "data/processed/ibm_aml_temporal/val_account_ids.json": {
+      "sha256": "1ce2beba9727291bb409e9bb9a62c88bb3d7968b3108cc658a35876957a41c26",
+      "size": 3883495
+    },
+    "data/processed/ibm_aml_temporal/test_account_ids.json": {
+      "sha256": "5ea7d7fe64681c04c3954b57a56964b5c348ab8bf3838c864cfc3b8a2412a6bb",
+      "size": 4486692
+    },
+    "data/processed/ibm_aml/train_accounts.parquet": {
+      "sha256": "2da074cd7860ba75b4254db5d2906457948abe354375b0ad678011863a050772",
+      "size": 17692622
+    },
+    "data/processed/ibm_aml/val_accounts.parquet": {
+      "sha256": "83bd25224ddb54df1fc11f311602364562d8f6c2a9ce3f81d6d1d0f621288cd8",
+      "size": 7662982
+    },
+    "data/processed/ibm_aml/test_accounts.parquet": {
+      "sha256": "d6224e33d4a33175963957812dd1664021a19f2c2530f96b19b90262f7117766",
+      "size": 8683487
+    },
+    "data/processed/ibm_aml_temporal/scaler.npz": {
+      "sha256": "518c6944cc869bda9136bf0296d7e3cfe1b8e4987f5c7ddc509c9ff928ad7b92",
+      "size": 1019
+    },
+    "data/processed/structural/ibm_aml/snapshots.pt": {
+      "sha256": "38c10ee6646a74ea6f64a9247418e49a5c857c3910ebfd1d79e69b13a7f7fe13",
+      "size": 1146817615
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/results.json": {
+      "sha256": "b6ac682e3eb71ef1af1734f14b58445357686fb55b45bd2cabe91c594273acff",
+      "size": 10039
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/classifier/bert_backbone/config.json": {
+      "sha256": "730a50ed2bebb5f34568a670dffe8b7400214fc90bca1e7fd4179e8f24eed626",
+      "size": 731
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/classifier/bert_backbone/model.safetensors": {
+      "sha256": "cea3f58b46e4b0a0565c4dcd50e9023b980b8a2bcb0115644442f7edf8860a3f",
+      "size": 3410344
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/classifier/heads.pt": {
+      "sha256": "e35f87c14caac9a99550b61e1004bb8e9d13b3685a77a1c440937b3c395fa435",
+      "size": 333352
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/pretrained_mlm/config.json": {
+      "sha256": "f7b76e3e029dc2c920c43d02cc78860ead5eaaf6631810090c8f3d2e19732341",
+      "size": 577
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/pretrained_mlm/model.safetensors": {
+      "sha256": "38ea5be78ccc310f6f18dce3277f198b7ace0d25471cc2541ccf1e54f7c771a1",
+      "size": 3344128
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/pretrained_mlm/special_tokens_map.json": {
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "size": 125
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/pretrained_mlm/tokenizer.json": {
+      "sha256": "bbfa1ea9057b00088d31cf882168a91602bc7284c308740fb606748d8dd6e3f1",
+      "size": 2146
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_42/pretrained_mlm/tokenizer_config.json": {
+      "sha256": "c82f13b80872eabb983dabe2449a4d3a450c0be395a866c3fa5ea143ab693b63",
+      "size": 1136
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/results.json": {
+      "sha256": "6557744581c7832af82f074d5d911dc486ba84c0320ceb6980b916abece06791",
+      "size": 10038
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/classifier/bert_backbone/config.json": {
+      "sha256": "93e46f4a8c361b309e3401d237b60723a46a363c9735b370b79a6b4b55ceac54",
+      "size": 732
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/classifier/bert_backbone/model.safetensors": {
+      "sha256": "52ae5977e037495d059b0353eeeeb7ff54935dca6ca451d2cc71d6e412a7eeb2",
+      "size": 3410344
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/classifier/heads.pt": {
+      "sha256": "f3e92c4e2fd487dec892feaef15f615cf83934aea1dae56c8a0a2e1e0b1cbc3d",
+      "size": 333352
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/pretrained_mlm/config.json": {
+      "sha256": "f7b76e3e029dc2c920c43d02cc78860ead5eaaf6631810090c8f3d2e19732341",
+      "size": 577
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/pretrained_mlm/model.safetensors": {
+      "sha256": "a346b00d52bcfdcef6d26f17f5cc3abb9ae75e776dbd731ef4e59a7517091886",
+      "size": 3344128
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/pretrained_mlm/special_tokens_map.json": {
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "size": 125
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/pretrained_mlm/tokenizer.json": {
+      "sha256": "bbfa1ea9057b00088d31cf882168a91602bc7284c308740fb606748d8dd6e3f1",
+      "size": 2146
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_123/pretrained_mlm/tokenizer_config.json": {
+      "sha256": "c82f13b80872eabb983dabe2449a4d3a450c0be395a866c3fa5ea143ab693b63",
+      "size": 1136
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/results.json": {
+      "sha256": "85b1621fdf60062dbb55373028b260879d18dd99e84c68ffed02c338dd63cacd",
+      "size": 10040
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/classifier/bert_backbone/config.json": {
+      "sha256": "a87ca0beba18f970e449df27384c05a380b3d94a7928e4b03b084bb9da16b525",
+      "size": 732
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/classifier/bert_backbone/model.safetensors": {
+      "sha256": "223390bc1fc056fcf616025c5de0c11d45f5651453b02867a755504665dd63f8",
+      "size": 3410344
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/classifier/heads.pt": {
+      "sha256": "b31d89997f5681f2c11eccff548626cff295fb12e68cf78704ad5c298f2e5a6d",
+      "size": 333352
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/pretrained_mlm/config.json": {
+      "sha256": "f7b76e3e029dc2c920c43d02cc78860ead5eaaf6631810090c8f3d2e19732341",
+      "size": 577
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/pretrained_mlm/model.safetensors": {
+      "sha256": "b85135911040c88647efc44e17ffff4c0465db0f1834d5ef75157139da9bb922",
+      "size": 3344128
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/pretrained_mlm/special_tokens_map.json": {
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "size": 125
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/pretrained_mlm/tokenizer.json": {
+      "sha256": "bbfa1ea9057b00088d31cf882168a91602bc7284c308740fb606748d8dd6e3f1",
+      "size": 2146
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_456/pretrained_mlm/tokenizer_config.json": {
+      "sha256": "c82f13b80872eabb983dabe2449a4d3a450c0be395a866c3fa5ea143ab693b63",
+      "size": 1136
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/results.json": {
+      "sha256": "57dd74bf4d82f395623ca2009bb48320579f103b565c3b41dda3fc3eccbfd42d",
+      "size": 10038
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/classifier/bert_backbone/config.json": {
+      "sha256": "bbd37b3dfed4bf19e28c83d154e665b44a8bfc88a234b6cbe0603dda456924f6",
+      "size": 732
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/classifier/bert_backbone/model.safetensors": {
+      "sha256": "043124257706742cce524d51f3b7fc1ed53207e6ec6d7a31226afc79792e3f7c",
+      "size": 3410344
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/classifier/heads.pt": {
+      "sha256": "908f7378bbf2c21711fe213e8dfd74cd35107159a1beddc85cb21ccf45e1d33c",
+      "size": 333352
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/pretrained_mlm/config.json": {
+      "sha256": "f7b76e3e029dc2c920c43d02cc78860ead5eaaf6631810090c8f3d2e19732341",
+      "size": 577
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/pretrained_mlm/model.safetensors": {
+      "sha256": "beb425102704f88166c034a78a01c1c46f0ba8e1b5589d5a419f94c7f507a2f7",
+      "size": 3344128
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/pretrained_mlm/special_tokens_map.json": {
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "size": 125
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/pretrained_mlm/tokenizer.json": {
+      "sha256": "bbfa1ea9057b00088d31cf882168a91602bc7284c308740fb606748d8dd6e3f1",
+      "size": 2146
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_256/pretrained_mlm/tokenizer_config.json": {
+      "sha256": "c82f13b80872eabb983dabe2449a4d3a450c0be395a866c3fa5ea143ab693b63",
+      "size": 1136
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/results.json": {
+      "sha256": "689dc0baf8d25f0ce83e1d3910ef387c5a5232f2cb7627fbea9d0cf8ed7cfa7e",
+      "size": 10037
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/classifier/bert_backbone/config.json": {
+      "sha256": "35cb64a4b2023dc4af8400b52baf74c1d6b61cb5f057ae1a6e1a53ec7ca3a0a3",
+      "size": 732
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/classifier/bert_backbone/model.safetensors": {
+      "sha256": "71a35a29bbe4660b8d7aac81606c6be8d7d8d487502c2de4c059f96a5a24a018",
+      "size": 3410344
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/classifier/heads.pt": {
+      "sha256": "0d86b04de1d133cf8962ecf49d2f14aba22aec7a44868327b8fe43535a0a083a",
+      "size": 333352
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/pretrained_mlm/config.json": {
+      "sha256": "f7b76e3e029dc2c920c43d02cc78860ead5eaaf6631810090c8f3d2e19732341",
+      "size": 577
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/pretrained_mlm/model.safetensors": {
+      "sha256": "b5a99e57af3943edaee4da19998722c80a394bb542bae3c9464fcd8b385809de",
+      "size": 3344128
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/pretrained_mlm/special_tokens_map.json": {
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "size": 125
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/pretrained_mlm/tokenizer.json": {
+      "sha256": "bbfa1ea9057b00088d31cf882168a91602bc7284c308740fb606748d8dd6e3f1",
+      "size": 2146
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/semantic_encoder/model_artifacts/bert_scratch/seed_789/pretrained_mlm/tokenizer_config.json": {
+      "sha256": "c82f13b80872eabb983dabe2449a4d3a450c0be395a866c3fa5ea143ab693b63",
+      "size": 1136
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_42/results.json": {
+      "sha256": "08f2ee3e77b6a18f07537300c7425c7b8b9dad1ba150f1e844313b3a3f96e16c",
+      "size": 8793
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_42/bilstm_classifier.pt": {
+      "sha256": "d4609806403b10dc843a22f6aa7f514ffaae9e88e6a1706da0b580b93eddd12c",
+      "size": 2641918
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_123/results.json": {
+      "sha256": "b18c415b13edeba0f3efe02ab393220278e3bb0c12590df83a9713d5140fe31f",
+      "size": 8791
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_123/bilstm_classifier.pt": {
+      "sha256": "d6f3126df96e645cd5d47653a25a6117fe3fed383df6ce02f055b93ee3ef08c7",
+      "size": 2641918
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_456/results.json": {
+      "sha256": "e0839bc5684810ffb80cccd875e78df6b9f8653f2780d5f0a3945ca0837bd350",
+      "size": 8792
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_456/bilstm_classifier.pt": {
+      "sha256": "70b6db8a14d79b73f1646f6529bb1a671a8d894b55c9b625324c304e3ec4321a",
+      "size": 2641918
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_256/results.json": {
+      "sha256": "4c9e8a601ca54a0ed3d6ab9460f3ccc2f74ed4310b11ad647b5a33783b8ccf29",
+      "size": 8780
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_256/bilstm_classifier.pt": {
+      "sha256": "891a02a99839af28b46c1b2f530cc3123f34906855bfb899de66556af79082ed",
+      "size": 2641918
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_789/results.json": {
+      "sha256": "f004ff7e751470ed38365d4de0636ff7e118ff9a21daf380c7e1b8e02c6be04a",
+      "size": 8792
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/temporal_encoder/model_artifacts/seed_789/bilstm_classifier.pt": {
+      "sha256": "b1b3929e192429362f324d4c8c10b6ac653b1e283d807c0bb1812a2fdc6c7c57",
+      "size": 2641918
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_42/results.json": {
+      "sha256": "d95a1d5789de56719a1213a2fa01bc42d796325fe4de9beb60529765208690ca",
+      "size": 8941
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_42/gat_classifier.pt": {
+      "sha256": "6e01983aaf04678de62ee96192894af1198413bd04e32b1ddc9b6026a9a46efb",
+      "size": 926354
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_123/results.json": {
+      "sha256": "d836808cd0da3b946170390fd4a5576897d13ae2d104de47978b628c184acc48",
+      "size": 8940
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_123/gat_classifier.pt": {
+      "sha256": "4eca768c91471fdde02b57b5b377c6c5f5f3b7485feecd127ea33fa516217f66",
+      "size": 926354
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_456/results.json": {
+      "sha256": "d1e792a26390504c1336d8dd14cd3d59c832d6753dbc67a14c784ed5df9e9699",
+      "size": 8939
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_456/gat_classifier.pt": {
+      "sha256": "1d937716cce8e3b48915ac8d2e936db3452102e3175424901b7a16defd20a04b",
+      "size": 926354
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_256/results.json": {
+      "sha256": "9341d29ea0409bcdbae251a1b331a86a4cf412292691089201bc2aaf8ce4ce5d",
+      "size": 8929
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_256/gat_classifier.pt": {
+      "sha256": "6271b60484007078586ae90c91770af13310ca398717de120fd14331dbbd9a5e",
+      "size": 926354
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_789/results.json": {
+      "sha256": "42aec834bd01371b8ff7a588e6dca7d00d179bccc491d6a3dd2c1a2efe009273",
+      "size": 8939
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/structural_encoder/model_artifacts/seed_789/gat_classifier.pt": {
+      "sha256": "9a8f9340e7c76dd1a700529c289d475fb16d164300d6f9b01bc1a2631f6b8ed1",
+      "size": 926354
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_42/results.json": {
+      "sha256": "47da1b1d52a56102a640e07288186f8fb07e375c434788db62800454f7a4479c",
+      "size": 1681
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_42/xgboost_model.json": {
+      "sha256": "272b83079b9ef365bfd7e5253aabbfc6caa11fb93d8a2c54e2a60d887a30dbf1",
+      "size": 970847
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_123/results.json": {
+      "sha256": "946415b8f8d2e8979ef6415d6cd4c7b03b2f8332ce618bf3cf69cf7b57b7bc17",
+      "size": 1688
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_123/xgboost_model.json": {
+      "sha256": "65c80ba1726f716503c4df4422ea3d209ab3030cb3974763d2fd06cd73d9e43f",
+      "size": 317590
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_456/results.json": {
+      "sha256": "f4fa9bbe72831e5805d40dc483c7834bf0bbad3cb19c739a16ab8ef28ec3d901",
+      "size": 1689
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_456/xgboost_model.json": {
+      "sha256": "05421a1c2a19af3bcf5cf7c4128d57aaad00430e5d7cd54c189bccbf1dae1ff5",
+      "size": 847990
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_256/results.json": {
+      "sha256": "5e96236c2ddc3dda42fa75ed131d71c4b4235bc900ddd4a955a2c5c2047f0200",
+      "size": 1691
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_256/xgboost_model.json": {
+      "sha256": "c56e218980592ddcf429d755c1a7b696ba9f95fa321567024f4701537a74ceec",
+      "size": 993529
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_789/results.json": {
+      "sha256": "22ada5d893658556a8b97f7d57af9dc7bf820a6c6191effdf75fd31641cee0e5",
+      "size": 1689
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/xgboost/model_artifacts/seed_789/xgboost_model.json": {
+      "sha256": "c260b2a135454796d3670dc7a28555ce176fe35b18a5a0c8e5ce4effea3c2ef1",
+      "size": 633930
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_42/results.json": {
+      "sha256": "2788fcf27b676cd29aaa9abd6870f75ee2b03aa2912d824134d9d09d80e57a94",
+      "size": 1244
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_42/rf_model.joblib": {
+      "sha256": "9f08b26ccb9e14e6311e983d0a194cfa6991ca5570bf7698d1659aa7dc99bebf",
+      "size": 35106282
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_123/results.json": {
+      "sha256": "5a0f0e816db57966d4bb5259f30e13d3ffabb66c52a1b6018f8fc88517a158df",
+      "size": 1246
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_123/rf_model.joblib": {
+      "sha256": "c49f073b06ac9f951f8efa19a489c7b0ff664ff4b9832c7d07c606ef92f3344e",
+      "size": 35149322
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_456/results.json": {
+      "sha256": "d8683c7a8ee7ae382a324a286557aaca437df8fa1b4bd6ea18faddce210c5ced",
+      "size": 1248
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_456/rf_model.joblib": {
+      "sha256": "f9c87c6db5ec876efa53004f987915fb4cc55aba80ea7483833be2bb82529742",
+      "size": 34902762
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_256/results.json": {
+      "sha256": "fdb6a0e1e6a3fddc8d27c4383482f7477bebcf691587b9677be7da325b3cd1e4",
+      "size": 1242
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_256/rf_model.joblib": {
+      "sha256": "bc531b4f71f0d9d84f2b924cc07fd4dbb9bf49ecc6eab4bf1c3e427172b2f509",
+      "size": 35087402
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_789/results.json": {
+      "sha256": "6b57b6453666ee83f549fb34c979e882b593925c5cfb9327b7c06b6d6b8d2054",
+      "size": 1247
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/random_forest/model_artifacts/seed_789/rf_model.joblib": {
+      "sha256": "db383f5734c4ee61e6358ec72fa76ef4eb0b6627213908127b6f1c78e2c4384c",
+      "size": 34698762
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_42/results.json": {
+      "sha256": "8f6637fde5e6a77d114caa6c809f2a4ef6a7e7f2033b357754c2cbd6c6d82c00",
+      "size": 1218
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_42/logistic_model.joblib": {
+      "sha256": "13904392097800ac2d95372aa2855043da8f1a40a92c3928f6f29b965e0d7706",
+      "size": 6681
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_123/results.json": {
+      "sha256": "c536feae8c858faaf5b75473bdeeeae351bd2a31508efb6e53aec0838af1fe64",
+      "size": 1219
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_123/logistic_model.joblib": {
+      "sha256": "97f12f190be79e7644e86a77a6cd6935a1247d50524d679189975232b1ba440b",
+      "size": 6681
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_456/results.json": {
+      "sha256": "5eb2dcd278d89dab8f33768a548e3ef35365feb4c8d7b36016734ab4fb4637dc",
+      "size": 1219
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_456/logistic_model.joblib": {
+      "sha256": "05c551bf59282274088d9780dccccf8bd437b1c59b83f50792b7f88dba10cfda",
+      "size": 6681
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_256/results.json": {
+      "sha256": "2c290650fdb0a0f55047d4472946fdedd43c05a6c4d78b29edb10575da1631e4",
+      "size": 1219
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_256/logistic_model.joblib": {
+      "sha256": "f82453d2c09dfd6dd150286f9ba227129a9564082b23d0f50eb1292513021e82",
+      "size": 6681
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_789/results.json": {
+      "sha256": "def6c971e7978a362fc73738a71c49603997146766b8d35b34c20f9f81dfe568",
+      "size": 1219
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/baselines/logistic_regression/model_artifacts/seed_789/logistic_model.joblib": {
+      "sha256": "7fbd757c54ddf56e17ebf3d4f6c3ddaed728c3464f8c10ebe5c415fcb3ecb282",
+      "size": 6681
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_42/test.npz": {
+      "sha256": "0e8c6b531038622f0f2cfc5e0f5f09f772c35f7969a839ac0dd65949608bfe82",
+      "size": 29976586
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_42/meta.json": {
+      "sha256": "f9673802f306e10a89c1c8884ec0e5a17f8c571c3cc725b68e05f9b85c8665e1",
+      "size": 1398
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_42/export_provenance.json": {
+      "sha256": "23965869506c1524ae112842b69c985a4774e9c3eaa42aa3d8397ebd5cb68514",
+      "size": 991
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_123/test.npz": {
+      "sha256": "72cebbc5528ca76cb6d3225b2e4c73c62bdc9c5815bb809711fb83980941fa42",
+      "size": 16332341
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_123/meta.json": {
+      "sha256": "4d53c7f190db25961cb1b2d45493e179e76d167579d653eaf43d40b7a932ef56",
+      "size": 1398
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_123/export_provenance.json": {
+      "sha256": "045de90de390d28c8707c0f9ec427d9b3024b2cc7b349e57eaca023403161499",
+      "size": 992
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_456/test.npz": {
+      "sha256": "042e88d47e5ff0d0a5941bafadd15277abd3ec42e06a78905d0c1e475f2614d4",
+      "size": 20869807
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_456/meta.json": {
+      "sha256": "4891f2ebcf70b9b603b2be2b4434836b1862944db1daee4017cd95fe9e1c993d",
+      "size": 1400
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_456/export_provenance.json": {
+      "sha256": "fc7c74fa2eb920d148c5a05e99e2d289d5801ab6272c143dbbc32195ffb154ca",
+      "size": 992
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_256/test.npz": {
+      "sha256": "3197721ef25d9735b6bf962e4e4633691f449982abd07c7000bdc94c1c9f9da8",
+      "size": 22584852
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_256/meta.json": {
+      "sha256": "ecc70e43dc955632d3b2a81aab8d19e32d41b32e3f79506bcf34269de3baeebe",
+      "size": 1397
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_256/export_provenance.json": {
+      "sha256": "4428bc0aa476ee9e747d61f46dc800f2e30402273a592e08276fd02c4bc3c0dd",
+      "size": 992
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_789/test.npz": {
+      "sha256": "45722cb13eeaffaea2b23d05b99e18a93df5a5164b5aa98fcb18df88387cc47e",
+      "size": 18350547
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_789/meta.json": {
+      "sha256": "4b01d227b508ced39cb159629c6c8f247afb4946cca10351560a6c521ce4bf0a",
+      "size": 1397
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/semantic/seed_789/export_provenance.json": {
+      "sha256": "dea158cc9f4ad904dfef57660fb47855b912dba50343d72c0886995ed553c973",
+      "size": 992
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_42/test.npz": {
+      "sha256": "64539e166b3604346c84943742d5a69f69c5ac9adaa5b1d073fc730a268b5f4f",
+      "size": 108966919
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_42/meta.json": {
+      "sha256": "bde958363dd9735d14ea7758aa24eb065d0ac716ebf849b590e6c29f542734b0",
+      "size": 622
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_42/export_provenance.json": {
+      "sha256": "069db4f93163b4d61cafafc1abf9d484070451e75522fa71aa399be80526b1dc",
+      "size": 262
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_123/test.npz": {
+      "sha256": "e1896592e6f401c3563cd18924184611c4b0775d2b712fcefbc7365a373affcc",
+      "size": 108156117
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_123/meta.json": {
+      "sha256": "fb7f15b1ddfc698aafbc5c51ce7c6a90365a8355a99db35144626a5d20b4ac30",
+      "size": 621
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_123/export_provenance.json": {
+      "sha256": "42e25d63de3276a4cf9f7eb79b528b7e3c9d910f043d92c1acd2fc1de2dc9845",
+      "size": 263
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_456/test.npz": {
+      "sha256": "c03daa2ac245bf5f23e5c6c79cfdc850dc4c4b3a059c1fcfcd4f43c35e4cc6aa",
+      "size": 108345990
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_456/meta.json": {
+      "sha256": "01e26db1fd94bdd0c18b3b75a7e7f650a6640d6313421b9fd3ab405bdb130aa0",
+      "size": 622
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_456/export_provenance.json": {
+      "sha256": "b7f2ce86a64cf227c5cdbc80ca0ca5857f26ed38c43e0a1be24e4c2649644cb0",
+      "size": 263
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_256/test.npz": {
+      "sha256": "4f6d1099324a065681c6147c9f8ec50608e281dbd1c973af7c4ca41442ccb132",
+      "size": 108238733
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_256/meta.json": {
+      "sha256": "d83db5faf63c1e60f5eedadbee8cb4c2b2d204720591c601b1800b0959845ee3",
+      "size": 622
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_256/export_provenance.json": {
+      "sha256": "38d9716f21a5cbe6dae6b75ec7a3f1c627c7f1c497d24b20e0d5dc4fca77e740",
+      "size": 263
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_789/test.npz": {
+      "sha256": "372c43fe53893843ce4a5503af4c1d9f6fd08a48e12b7d3424c9891235be96c5",
+      "size": 108708847
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_789/meta.json": {
+      "sha256": "566df52708d01d99cc9d50bb3d530ce7e0a028f60e9def24772a3d7c55fbaf85",
+      "size": 621
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/temporal/seed_789/export_provenance.json": {
+      "sha256": "200ec49a0cb2a80bebfc2b578b6fe545ff1ee1ed89a360ebbab87b2f2c762f53",
+      "size": 263
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_42/test.npz": {
+      "sha256": "56bb93db38ba87097e5ab7f62699db99aefc70c5f9414fa411aa2906b98b1a6e",
+      "size": 108602941
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_42/meta.json": {
+      "sha256": "d911c91fcad28c0bd223f0753e446fc61ab0594dd0a802f832efbcc343684038",
+      "size": 694
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_42/export_provenance.json": {
+      "sha256": "287d7681958dcb489a96103c6a70ca84395c28e931329a78d82aa72ad9ff1556",
+      "size": 306
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_123/test.npz": {
+      "sha256": "311a3e8240088e34e67f68103938a45d3944d8e069ddd42205ef2cafa1582e82",
+      "size": 108366287
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_123/meta.json": {
+      "sha256": "2d23dc3056d377c37d0c4583ee91c705942ffb805bc854f0145d865103eff27d",
+      "size": 697
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_123/export_provenance.json": {
+      "sha256": "5eae9dcbfdba4fbf678ff67f779e7c12c7a12c7da96d60fd2fc757c734819022",
+      "size": 307
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_456/test.npz": {
+      "sha256": "f3aedcb8eca35cb3284f2c3fbbb32efc0c5263fc14d797257b7076e5bfac9b31",
+      "size": 107377495
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_456/meta.json": {
+      "sha256": "33465e76aa448d892734c3edc53ea4c0f6e4a9c77b2a8c9ec69827f6f2576d2e",
+      "size": 696
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_456/export_provenance.json": {
+      "sha256": "fc867ecbd8112cb239719d9f5b32c1140d3e401b688329a6446c49fefbbfe4a3",
+      "size": 307
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_256/test.npz": {
+      "sha256": "e4c8907aacdb15559af3094a4637310bb4d81312253cd2c6c615484d3a2021db",
+      "size": 108402568
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_256/meta.json": {
+      "sha256": "7132a62f0e611509ef979f11034b47e9f11da60574592e96e4b81bd4088703d0",
+      "size": 698
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_256/export_provenance.json": {
+      "sha256": "d4e55b5051ca50df744e9e5fe76214e44fe50d25e26c81a7d9505deaff4b02f7",
+      "size": 307
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_789/test.npz": {
+      "sha256": "935fcbc8008bb59eb9c852f133218e8dfcb48c8cfe8432bc4886b9d8326d9cde",
+      "size": 108489523
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_789/meta.json": {
+      "sha256": "4222cf763c0b635b8b3a09493096128545b401122db169931891235b5cef7201",
+      "size": 696
+    },
+    "results/ibm_aml/runs/238a4c76fc592a00/clean_v1/fusion/embeddings/structural/seed_789/export_provenance.json": {
+      "sha256": "51cc6cb15512f9a7f2721b4cedfed2906d08d6694d0c2cdaffed9a1d1db83952",
+      "size": 307
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/experiment.json": {
+      "sha256": "00bbb22785e1bdd46eeba10817b405578d3d7f6f3fff3ff4006b4adc1cf64180",
+      "size": 2091
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_42/fusion_model.pt": {
+      "sha256": "9f9bf96dd3195cbb1b3a404413189748bfe373ca8f612230305f1fb550657b11",
+      "size": 72912
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_42/complete.json": {
+      "sha256": "6573974abea3cbec9cfcfad354f2cd45ac86053a6fabd9657881deb3503f56d2",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_42/results.json": {
+      "sha256": "42a7bf19418a28d3aefccab5f323d74de0bc5f1928524e17d935b85dca6ff217",
+      "size": 5496
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_42/predictions_test.npz": {
+      "sha256": "2146659aeff1de50bf085c73816472587659430e8b87f707342ac41adaa468d9",
+      "size": 2153988
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_123/fusion_model.pt": {
+      "sha256": "97329e40dadc4f83fb19276134d2ea22267d9a97feb6c65917e42d0b3e626ca8",
+      "size": 72912
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_123/complete.json": {
+      "sha256": "4aa93b724ebcad08e28c89730bede312cf7c1eede6dd5888c74e5d0165d08a0f",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_123/results.json": {
+      "sha256": "06241471007c472e97f18868597c93956c97dc6e04ce7306794c81269d19692c",
+      "size": 5326
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_123/predictions_test.npz": {
+      "sha256": "45d8d5eee46606239b7ef8019a1f0dbcf35b3ab830fcae8073b2aa060b08ba03",
+      "size": 2145263
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_456/fusion_model.pt": {
+      "sha256": "faf8a3f12b19e4bba3b31cfd25752d782fdd2294c5b273965673df4b12ae32cc",
+      "size": 72912
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_456/complete.json": {
+      "sha256": "862bb02fa88ce42947dc7e8d30a0bf1a8bad542b54f0ba9b1a6a2a1422368cc4",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_456/results.json": {
+      "sha256": "7bd165e3d22e474a23b6f88843fb2e7884acd2ec412b8b6fed728876cee3758f",
+      "size": 6338
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_456/predictions_test.npz": {
+      "sha256": "2a88a4605226dfbd7844228190ee9978fbb249d550aa18464e6cd9f74ebc7b52",
+      "size": 2152984
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_256/fusion_model.pt": {
+      "sha256": "bbe8bb48675c7af47228939c1c56be6278f5a32bdcbf9549e3b197c19339d3eb",
+      "size": 72912
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_256/complete.json": {
+      "sha256": "fe919dcf6272c612f379aa28d1c9b6231af6c84414239dc66400150cd8c7d64c",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_256/results.json": {
+      "sha256": "76be0b8ea7ca99f4fd6be5c834d1cbf63455a094f639b60a75d294890bb34fd1",
+      "size": 5778
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_256/predictions_test.npz": {
+      "sha256": "0f763d34e9d8121a1c60e10c46c486f4df411e807631296184bf5f6569e8dd1a",
+      "size": 2138570
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_789/fusion_model.pt": {
+      "sha256": "92a35f54426e3fa5622f3b3eef487ad0eeb1d708f1862b9df802ff80dac85c50",
+      "size": 72848
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_789/complete.json": {
+      "sha256": "e01c324920853da36bcce29fbd56b9166f56e5f20d21814623dbc6c4c95a84e8",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_789/results.json": {
+      "sha256": "86e47ee658d24c72873f22f678544bb2277c09229ce56a45060bb0b5444e5671",
+      "size": 4346
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/T/seed_789/predictions_test.npz": {
+      "sha256": "b2cbdfe75cb10daba58dad1130dfe63bd34307db5ee8f799858dbecd52a2da0f",
+      "size": 2139829
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_42/fusion_model.pt": {
+      "sha256": "3de57796a6344b462fec59bc3f891e4c68194652eff47de415e2d1ed5018383d",
+      "size": 141712
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_42/complete.json": {
+      "sha256": "dffe74afb2907bb1fc02a767be34e31c6c8e97a672783d3cfc2eb5f375bacf0f",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_42/results.json": {
+      "sha256": "27c62548c177a6543deb2db85b6869a63f844320d2b0dbe20c4f997f06da544a",
+      "size": 4579
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_42/predictions_test.npz": {
+      "sha256": "241c1ef1bbc4fed9b67fb9ff5f3cf478d40c46a5e14f918ef250e37947896f69",
+      "size": 2150958
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_123/fusion_model.pt": {
+      "sha256": "e77f4b51b88b90c888b3820012c99a2ce0d0e2ebb198b61853bfb3c16f3b44ad",
+      "size": 141648
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_123/complete.json": {
+      "sha256": "6a22398ba50423bf356b441bac3d9c4d148e808b08cdd382a9293aac1aab332e",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_123/results.json": {
+      "sha256": "c08530234d0a374c8b779d6cb47ba12789a1e87e284897b79de4d5e4262aead3",
+      "size": 5431
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_123/predictions_test.npz": {
+      "sha256": "01fbd70149a4344b44cdf521bdf4d9cbbf55207a918ca72e82733e960b59e679",
+      "size": 2159164
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_456/fusion_model.pt": {
+      "sha256": "a2700db7cffec7675498efece7348efba05827abc3a450c44996e8d8f1e374f3",
+      "size": 141840
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_456/complete.json": {
+      "sha256": "82d90700670fc11f3a035f056efc1745dfae8f698917bb96e24a301edafbe74a",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_456/results.json": {
+      "sha256": "da7a7439c645a162b7b40c156a3704108a9719b03170ec46e5e9954c85d468e5",
+      "size": 8122
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_456/predictions_test.npz": {
+      "sha256": "938501de3b9afcd59ba26bf4533d6701e82a5e41fe7b30431d6f23d3cae0ce34",
+      "size": 2157074
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_256/fusion_model.pt": {
+      "sha256": "f065ece0cf0154fe7fb50c08af3d8dd4bd5c15098bdc9e1fd796cb76f4e23266",
+      "size": 141840
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_256/complete.json": {
+      "sha256": "7e91239cbe1b1a6636f6bbb7ab988fff90033570ea4602508ffcff341df7ef5b",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_256/results.json": {
+      "sha256": "b150a52164e1ece88b21e06b79f7fb187ae43fd1ce4c6a0c803ad1de656a266c",
+      "size": 10095
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_256/predictions_test.npz": {
+      "sha256": "417bb5ba459bf3e3f10fb37878a22a5cec37188011fe82ac564cde33380ee0eb",
+      "size": 2147425
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_789/fusion_model.pt": {
+      "sha256": "fa8b7d54ffffc8f53dd8bc9665d3c84754e7fc890716941fc405a8791da9c5f9",
+      "size": 141776
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_789/complete.json": {
+      "sha256": "53f7cc7f9a812f6b10f7e4df22eb6a441adebf77bdd4e68c05b9c2b8589172fa",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_789/results.json": {
+      "sha256": "14547070ac7da2e3a82b72ad9f7dab3e0ead80e4c0debcb29f7122d6fd23c51a",
+      "size": 4554
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/ST/seed_789/predictions_test.npz": {
+      "sha256": "d277309e83fd46a54baf5168c64b7c8fc2bf8fb0a2ed59464f45801f62016500",
+      "size": 2145057
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_42/fusion_model.pt": {
+      "sha256": "97d8e9ba12cb6c9e91359741228aba8de950daa6daed0800fbd29636a4eccca6",
+      "size": 141776
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_42/complete.json": {
+      "sha256": "916727a5fa98f48c82e19f754206b09f6b5afd51678ebb81fc10f04036ba5a34",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_42/results.json": {
+      "sha256": "84ed7a5ac7f9458b920a289fa04ace3866b20ccc179772077ab27a261904e0d8",
+      "size": 6704
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_42/predictions_test.npz": {
+      "sha256": "f4c70bc8e97b90f2faba693698db0763edddb08119bc6a26822ddc4fb21658ad",
+      "size": 2204164
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_123/fusion_model.pt": {
+      "sha256": "f8c1718939ca00eb0266ee6d2738a4a1a541629dd882f159ccb0c3961bf5b72e",
+      "size": 141840
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_123/complete.json": {
+      "sha256": "814f5b8bfbf475fbb1d592e9ef1d63eb6d0b8ad83a0972e882b93b2b2ad2e4c8",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_123/results.json": {
+      "sha256": "3c22f0b2d4d4fbb8a2852cd6f1beb2621e8d16acd4a3a8210c2949b0bc45e048",
+      "size": 5551
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_123/predictions_test.npz": {
+      "sha256": "794118640210ff41f97d7f8496fac07a9259ddeb5be30c7d6e270be493ad7fcd",
+      "size": 2196602
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_456/fusion_model.pt": {
+      "sha256": "5360630fc4871fb6f47f8da13ac2fa1d9edcfe705e4f49233fc81075a7d447c6",
+      "size": 141904
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_456/complete.json": {
+      "sha256": "6af11dc36a02d2d627528a9c0203d7b0c017884a543b7ace95c26a1eb4db067c",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_456/results.json": {
+      "sha256": "4baaeb784742641dc20186e59a32657a92ad844d235599277839eb37c83a79c9",
+      "size": 5296
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_456/predictions_test.npz": {
+      "sha256": "6e718d1ea3fdf1b51f25e8f137d40ccbeb9cd05fb15d3beb6195e6d8660ed04e",
+      "size": 2187574
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_256/fusion_model.pt": {
+      "sha256": "63e7cc68385c0c3963a839f6e8dc154fdad94f4cce2845d57e1ee230fd074adb",
+      "size": 141776
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_256/complete.json": {
+      "sha256": "8be7a5ffe12d9ff54f5349b7afde7b4f25c6efaaf112a265fd2203126935f8cb",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_256/results.json": {
+      "sha256": "da926514d27c364d1d77a17889c5ac4f5eaaae11222532e5dbdd1d03596ee574",
+      "size": 6712
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_256/predictions_test.npz": {
+      "sha256": "6ef2abd3a6243efdfd71402303cceaaa7ce1f933ac55cbf6ec6785f42c4b2c52",
+      "size": 2201165
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_789/fusion_model.pt": {
+      "sha256": "86479f1ea2e26b4790e16ef23b86c556d2383bd3686c66737cb930e1996e2142",
+      "size": 141776
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_789/complete.json": {
+      "sha256": "0ecdb2e4874275756417939ce83df421f3a3c0b59e66557cbdaeef77e6cbeace",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_789/results.json": {
+      "sha256": "31272394a3ff2ebe3733a0d30d7a6c5ad633a2031bdc1c2b9cdda5a965e58b0f",
+      "size": 6000
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/TG/seed_789/predictions_test.npz": {
+      "sha256": "a89032df78a1fe5793850b104c26d908866fe6a18af0e9e04ccba6a86c5a762b",
+      "size": 2196374
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_42/fusion_model.pt": {
+      "sha256": "90178360bb0cacf3748c760f03aef042dad33a1ef03b713317f48aeea6e5e187",
+      "size": 141584
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_42/complete.json": {
+      "sha256": "872414292ffedc84fdf0d8577aa697a44f83286c80e5c9cdee1ea7d13b2c2ee6",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_42/results.json": {
+      "sha256": "f33fdf4dd9574709ceee0e15dc7090c60a15995dadbf867e7bfc1649975f2612",
+      "size": 8133
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_42/predictions_test.npz": {
+      "sha256": "a76a694d5f690eb16a5011bd1f0b3d157953038c2d7aa8903cf8273c58f3c193",
+      "size": 2207868
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_123/fusion_model.pt": {
+      "sha256": "e689519c3564f2179ab91857e6ece47fcd8f0d1bed81080fe4197b0c66791a63",
+      "size": 141520
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_123/complete.json": {
+      "sha256": "5739aa0ee5fddaf69ddbcf134833ae576b17df75ac2be2c0eb5cf4f1f932fae9",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_123/results.json": {
+      "sha256": "36f46aac29281f8d48b1f0ff0c1a4a5d8ce39587d1aa4e3ea87a833ca676ce8a",
+      "size": 6000
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_123/predictions_test.npz": {
+      "sha256": "a4df7c902a3ac5f6c2444903539f13245232d928e17d3e412fbc2b2701053856",
+      "size": 2202628
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_456/fusion_model.pt": {
+      "sha256": "bd170ef281d93ec1a86309d60025df2365baeb0b23dcb47d63589acd95c0d405",
+      "size": 141776
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_456/complete.json": {
+      "sha256": "b54f05c6f736613f624b68b97bb8229abb75402520514b72a2faf880d5a237de",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_456/results.json": {
+      "sha256": "d84fffd06af2d6d441b9e828adde6c92f377e111cc11ee4a05c2ec219903a2be",
+      "size": 5563
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_456/predictions_test.npz": {
+      "sha256": "e696188ddd5f0d61da6baf918b8b7ab680b6aa1a8d6eb0b4cd0ff7c493037723",
+      "size": 2189005
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_256/fusion_model.pt": {
+      "sha256": "ab76f71ae5005a478e7eeed1e49040413ad2317ca2017b14eaf97b630f039743",
+      "size": 141712
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_256/complete.json": {
+      "sha256": "95aaa6dbdc821f48945fe47166021b604796b2b072e069922b9b8a3ca4a09f2d",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_256/results.json": {
+      "sha256": "d3b3ed2e5cb1ab98155e9ae2fc3efaffd6949a34227da23a5120dbc7167bb59a",
+      "size": 7130
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_256/predictions_test.npz": {
+      "sha256": "f103fe5aa641014a40bf16951c8481bd71cd54ec63caac31955ddbfb3f433201",
+      "size": 2204414
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_789/fusion_model.pt": {
+      "sha256": "88f28d48d89af598df8ce9dece2e759d31c4544cf20eacd121969ce8281b00eb",
+      "size": 141712
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_789/complete.json": {
+      "sha256": "ed5f65ec4204e6267c812eb3d964f1b8f3a896550e8203f54dae3aea4ff30151",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_789/results.json": {
+      "sha256": "185744ebffa91903ac21db5dfb70bc1f420df1607357f6507919456a5d071eb9",
+      "size": 7139
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/SG/seed_789/predictions_test.npz": {
+      "sha256": "66d46082f078d1e66fe445311535be94bddef0ca8f04ebd6cbfec50bb14a1139",
+      "size": 2204493
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_42/fusion_model.pt": {
+      "sha256": "3bd869977714e81433b682229e0a7ecba16aabeab06aeddca00fc36c59e7dd4f",
+      "size": 210576
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_42/complete.json": {
+      "sha256": "3eb20e4eb8a2fc2bb7b8c2cb4882b234be0d5bc9bc5e507ee2ee681c50dffa98",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_42/results.json": {
+      "sha256": "236cc92e6e6b6dae4f151f36a6dc250c8aa60ff4df363511d173da3d22d2eb6e",
+      "size": 7641
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_42/predictions_test.npz": {
+      "sha256": "b01dbde7aa0f3ef2034b796079ff4a06ce039d0248c25b4d5b2e4d2e29821e72",
+      "size": 2202964
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_123/fusion_model.pt": {
+      "sha256": "10bad8275c1f790b6cad99b947e445177ba3d771f55131d23864fa1c579001cb",
+      "size": 210576
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_123/complete.json": {
+      "sha256": "e3d9182070a3b01a08ee5fa522107770cee56c56a0f4f1170a2562690586b3d8",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_123/results.json": {
+      "sha256": "9cf929b5d423bad36efdc4c9735e5e05c3fbe489551c0a1a7ddaf26d97217ab7",
+      "size": 5790
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_123/predictions_test.npz": {
+      "sha256": "83a12fec51b20da519e2712311051161f03a97255fcfc5d34e57b729e0bd4520",
+      "size": 2196363
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_456/fusion_model.pt": {
+      "sha256": "f0963e947452bb137011989c3fdcd031956c8bcd7d931202b8cda042917e62b7",
+      "size": 210768
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_456/complete.json": {
+      "sha256": "d81424812b620ac7fe94b9ee1d780a6a142acc322d3009856eab7902f2a4e257",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_456/results.json": {
+      "sha256": "175c59cf12940d92ba4c7210bf2b88e7d6c251eb31e2d96f33bfdbed620d420e",
+      "size": 5793
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_456/predictions_test.npz": {
+      "sha256": "eb0d217f0bacd3fc686cdb84aa0e52d6678d2c05bfa3064913cbc91b2e14bcb0",
+      "size": 2187364
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_256/fusion_model.pt": {
+      "sha256": "1cbc15641f6adc61386954ec87e7a281860f983e3f6abd4c33752b0c8f581373",
+      "size": 210704
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_256/complete.json": {
+      "sha256": "bda6c065ca3f805f42d6f318676a235efed513af895e01028e36a5e27be0a651",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_256/results.json": {
+      "sha256": "9c48a46191016c4cbd2e96bcb88a15db93955d5e6a534d6c98aa654937d34ddb",
+      "size": 7803
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_256/predictions_test.npz": {
+      "sha256": "6fd94dfba76fa81dd85743b65e7c536b27a1f4433baf91a4ade3ea25f3da0bef",
+      "size": 2204675
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_789/fusion_model.pt": {
+      "sha256": "3f0311dfe28b328b6b98a9f877a8de7282f264c04cf1750a787db9d709d150de",
+      "size": 210640
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_789/complete.json": {
+      "sha256": "3fe8cad3c7237c1d37f74ac0a4ac8cb86a4e739470ab83c5dca25ad8142f3be7",
+      "size": 476
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_789/results.json": {
+      "sha256": "5c0bbc3e7f09fb0552e5273360ae5763054f202f18ff08c9dc6018aba3943282",
+      "size": 6244
+    },
+    "results/ibm_aml/fusion_runs/238a4c76fc592a00/concat_reference_v1/STG/seed_789/predictions_test.npz": {
+      "sha256": "e086405755a4290872d4b684ca6f4525090df0819e1280727d2de171a867f769",
+      "size": 2195164
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_accounts.parquet": {
+      "sha256": "4047a7b72535160172d2d8f1bd48eca803855e820f2ba1be3d67d2484b5e3324",
+      "size": 8655537
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/labels.parquet": {
+      "sha256": "5b00f96796efe445ba92eaf75a2e3509e6b1a09307f2afea60cadb471cc28c61",
+      "size": 2274391
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/full_window_labels.parquet": {
+      "sha256": "d4250b1fad22679cbc05709dbde35c357eaf44e9058a8f36cc474488731638ab",
+      "size": 2283516
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_tokenized.parquet": {
+      "sha256": "c9198d00266aeca068c280d85090701b52b4ca47ff1fbcac70fe8cde5776a4f5",
+      "size": 52879281
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_sequences.npz": {
+      "sha256": "fe5fdd1a773c9139a6d8b0822e1d41d6288f2328081fbc2ab07c31dc007af790",
+      "size": 68697817
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_account_ids.json": {
+      "sha256": "2ddae4a0a0f3eab8e41682d0b6addd3e00a58419509b4610a55f510497c775da",
+      "size": 4483029
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/test_snapshot.pt": {
+      "sha256": "43693cf5dde9e49883974ce01e8084ecbe961e8d2d339859cff2b61b4b371c4d",
+      "size": 437822146
+    },
+    "data/processed/ibm_aml/eval_windows/pretail_v1/build_manifest.json": {
+      "sha256": "0d5df4f00e49dbe4c5f594f8e2d1bd732eedefe3cc8cf566661945004dc96086",
+      "size": 4445
+    }
+  }
+}

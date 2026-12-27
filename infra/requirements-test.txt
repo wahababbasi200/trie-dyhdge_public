@@ -1,0 +1,4 @@
+# Offline backup/migration tests; install alongside the local or server environment.
+pytest==8.3.5
+huggingface-hub==0.35.3
+nbformat==5.10.4

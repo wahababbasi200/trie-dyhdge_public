@@ -1,0 +1,21 @@
+# Environments, caches and logs
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+mlruns/
+*.log
+
+# Credentials
+.env
+*token*.txt
+
+# Data and outputs: only the small configuration files are kept in git
+dataset/
+data/*
+!data/configs/
+results/
+*.pt
+*.npz
+*.parquet

@@ -1,0 +1,3 @@
+[
+  {"name": "tuned", "lr": 3e-4, "warmup_steps": 500, "weight_decay": 1e-5, "dropout": 0.1, "evals_per_epoch": 8, "smooth_window": 3, "patience_evals": 12, "max_epochs": 30}
+]
